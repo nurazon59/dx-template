@@ -17,15 +17,15 @@
     "test:watch": "vitest"
   },
   "dependencies": {
-    "@napi-rs/canvas": "^1.1.0",
-    "chart.js": "^4.6.1",
+    "@napi-rs/canvas": "^1.2.1",
+    "chart.js": "^4.6.3",
     "exceljs": "^4.4.0",
-    "unpdf": "^2.1.0",
+    "unpdf": "^2.2.3",
     "zod": "^4.6.7"
   },
   "devDependencies": {
-    "@types/node": "^26.6.6",
+    "@types/node": "^26.6.12",
     "typescript": "^7.0.2",
-    "vitest": "^5.1.0"
+    "vitest": "^5.1.2"
   }
 }
